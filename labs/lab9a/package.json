@@ -1,0 +1,8 @@
+{
+    "name": "az104-lab9",
+    "version": "1.0.0",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    }
+  }
